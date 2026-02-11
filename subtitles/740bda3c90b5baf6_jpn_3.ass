@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:50.84,0:00:54.92,Default,,0,0,0,,悪魔城ドラキュラ\N－キャッスルヴァニア－：
+Dialogue: 0,0:00:55.01,0:00:57.43,Default,,0,0,0,,月夜のノクターン
+Dialogue: 0,0:02:00.84,0:02:04.80,Default,,0,0,0,,{\an8}サン＝ドマング\N１７８０年
+Dialogue: 0,0:05:28.96,0:05:32.63,Default,,0,0,0,,10年後
+Dialogue: 0,0:24:24.63,0:24:26.51,Default,,0,0,0,,コナミの\Nテレビゲームに基づく
+Dialogue: 0,0:25:47.96,0:25:51.92,Default,,0,0,0,,日本語字幕　小林 龍

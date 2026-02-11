@@ -1,0 +1,373 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.67,0:00:10.67,Default,,0,0,0,,-[eerie music playing]\N-[sizzling]
+Dialogue: 0,0:00:16.76,0:00:17.59,Default,,0,0,0,,[blows]
+Dialogue: 0,0:00:22.51,0:00:25.89,Default,,0,0,0,,To the one before whom evil trembles.
+Dialogue: 0,0:00:25.96,0:00:27.92,Default,,0,0,0,,[Vaublanc] I give my devotion.
+Dialogue: 0,0:00:28.59,0:00:31.97,Default,,0,0,0,,To the Devourer of Light, the Messiah.
+Dialogue: 0,0:00:32.96,0:00:36.13,Default,,0,0,0,,I pledge my service, forever.
+Dialogue: 0,0:00:38.26,0:00:39.89,Default,,0,0,0,,[sizzling]
+Dialogue: 0,0:00:41.80,0:00:43.80,Default,,0,0,0,,[eerie music building]
+Dialogue: 0,0:00:46.38,0:00:47.42,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:00:48.55,0:00:50.55,Default,,0,0,0,,[dramatic opening theme music plays]
+Dialogue: 0,0:00:57.63,0:00:59.05,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:00:59.92,0:01:01.92,Default,,0,0,0,,[insects trilling]
+Dialogue: 0,0:01:02.01,0:01:03.39,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:01:03.46,0:01:04.67,Default,,0,0,0,,[creek bubbling]
+Dialogue: 0,0:01:17.21,0:01:21.04,Default,,0,0,0,,{\an8}The vampires and night creatures\Nwere coming from all directions, Annette.
+Dialogue: 0,0:01:21.55,0:01:23.01,Default,,0,0,0,,{\an8}All we could do was retreat.
+Dialogue: 0,0:01:24.13,0:01:25.51,Default,,0,0,0,,{\an8}None of this is your fault.
+Dialogue: 0,0:01:25.59,0:01:27.59,Default,,0,0,0,,{\an8}Edouard would never have abandoned me.
+Dialogue: 0,0:01:28.38,0:01:29.84,Default,,0,0,0,,{\an8}[exhales, sniffles]
+Dialogue: 0,0:01:29.92,0:01:30.84,Default,,0,0,0,,{\an8}And now he's dead.
+Dialogue: 0,0:01:33.96,0:01:36.21,Default,,0,0,0,,{\an8}He knew the risks\Nwhen he chose to come here.
+Dialogue: 0,0:01:37.84,0:01:39.05,Default,,0,0,0,,{\an8}[sighs]
+Dialogue: 0,0:01:40.01,0:01:41.22,Default,,0,0,0,,{\an8}He was my family.
+Dialogue: 0,0:01:41.30,0:01:42.38,Default,,0,0,0,,{\an8}[gentle music playing]
+Dialogue: 0,0:01:42.46,0:01:44.42,Default,,0,0,0,,{\an8}I had no one after my mother died.
+Dialogue: 0,0:01:45.38,0:01:46.63,Default,,0,0,0,,After she was killed.
+Dialogue: 0,0:01:49.59,0:01:55.55,Default,,0,0,0,,[woman] {\i1}♪ Sunrise, sunset ♪{\i0}
+Dialogue: 0,0:01:56.13,0:01:59.30,Default,,0,0,0,,{\i1}♪ In the night ♪{\i0}
+Dialogue: 0,0:01:59.88,0:02:05.30,Default,,0,0,0,,{\an8}{\i1}♪ Your mother's Iwa ♪{\i0}
+Dialogue: 0,0:02:05.38,0:02:07.63,Default,,0,0,0,,{\an8}{\i1}♪ Is unchained ♪{\i0}
+Dialogue: 0,0:02:09.38,0:02:11.55,Default,,0,0,0,,{\an8}-[woman humming]\N-[grunts]
+Dialogue: 0,0:02:13.71,0:02:15.84,Default,,0,0,0,,{\an8}[sighing]
+Dialogue: 0,0:02:15.92,0:02:17.75,Default,,0,0,0,,{\an8}[humming continues]
+Dialogue: 0,0:02:21.84,0:02:22.92,Default,,0,0,0,,{\an8}[giggles]
+Dialogue: 0,0:02:29.67,0:02:31.50,Default,,0,0,0,,{\an8}[ominous music playing]
+Dialogue: 0,0:02:35.55,0:02:36.43,Default,,0,0,0,,[mouse squeaking]
+Dialogue: 0,0:02:37.55,0:02:38.76,Default,,0,0,0,,{\an8}[gasps]
+Dialogue: 0,0:02:38.84,0:02:39.80,Default,,0,0,0,,{\an8}[woman gasps]
+Dialogue: 0,0:02:40.88,0:02:43.05,Default,,0,0,0,,{\an8}[high-pitched ringing]
+Dialogue: 0,0:02:43.13,0:02:45.09,Default,,0,0,0,,-[neighs]\N-Sorry! She's sorry!
+Dialogue: 0,0:02:45.71,0:02:48.84,Default,,0,0,0,,{\an8}-[gasps]\N-See? Her bag is almost full.
+Dialogue: 0,0:02:48.92,0:02:51.21,Default,,0,0,0,,{\an8}She's been doing good. Real good.
+Dialogue: 0,0:02:51.71,0:02:53.54,Default,,0,0,0,,The crop will be good and cleared.
+Dialogue: 0,0:02:54.05,0:02:56.43,Default,,0,0,0,,[cicadas rattling]
+Dialogue: 0,0:02:56.51,0:02:58.30,Default,,0,0,0,,[woman humming]
+Dialogue: 0,0:02:59.13,0:03:02.21,Default,,0,0,0,,{\i1}♪ Watch over ♪{\i0}
+Dialogue: 0,0:03:02.30,0:03:07.22,Default,,0,0,0,,{\i1}♪ And protect ♪{\i0}
+Dialogue: 0,0:03:07.30,0:03:09.76,Default,,0,0,0,,{\i1}♪ You ♪{\i0}
+Dialogue: 0,0:03:13.09,0:03:14.51,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:03:14.59,0:03:15.63,Default,,0,0,0,,[footsteps approaching]
+Dialogue: 0,0:03:15.71,0:03:18.96,Default,,0,0,0,,[Vaublanc] And so many things\Nwhich could hurt you, child.
+Dialogue: 0,0:03:19.67,0:03:21.80,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:03:23.96,0:03:26.25,Default,,0,0,0,,Snakes, witches, secrets.
+Dialogue: 0,0:03:27.21,0:03:29.13,Default,,0,0,0,,Do you have secrets, Esther?
+Dialogue: 0,0:03:29.92,0:03:32.25,Default,,0,0,0,,-[Esther gasps]\N-[flames whoosh]
+Dialogue: 0,0:03:32.34,0:03:33.63,Default,,0,0,0,,[tense music playing]
+Dialogue: 0,0:03:35.88,0:03:36.92,Default,,0,0,0,,[sniffs]
+Dialogue: 0,0:03:38.26,0:03:39.80,Default,,0,0,0,,-[Vaublanc snarls]\N-[Esther whimpers]
+Dialogue: 0,0:03:44.17,0:03:47.05,Default,,0,0,0,,-[objects clattering]\N-[Esther whimpering]
+Dialogue: 0,0:03:50.80,0:03:51.72,Default,,0,0,0,,[Vaublanc] Ah.
+Dialogue: 0,0:03:51.80,0:03:54.43,Default,,0,0,0,,-[Esther whimpering]\N-[eerie music playing]
+Dialogue: 0,0:03:55.26,0:03:56.97,Default,,0,0,0,,[Esther gasping]
+Dialogue: 0,0:03:57.05,0:03:57.88,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:03:58.51,0:04:00.43,Default,,0,0,0,,[Esther grunting in pain]
+Dialogue: 0,0:04:03.01,0:04:07.76,Default,,0,0,0,,There will be no spells cast\Non my plantation.
+Dialogue: 0,0:04:08.59,0:04:14.47,Default,,0,0,0,,No charms, no dances, no songs.
+Dialogue: 0,0:04:14.55,0:04:16.80,Default,,0,0,0,,-[eerie music building]\N-[gasps]
+Dialogue: 0,0:04:16.88,0:04:18.30,Default,,0,0,0,,-[bones snap]\N-[music fades]
+Dialogue: 0,0:04:19.01,0:04:25.18,Default,,0,0,0,,[Annette softly] {\i1}♪ Sunrise, sunset ♪{\i0}
+Dialogue: 0,0:04:27.84,0:04:30.38,Default,,0,0,0,,♪ {\i1}In the night ♪{\i0}
+Dialogue: 0,0:04:32.09,0:04:34.97,Default,,0,0,0,,{\i1}♪ Your mother's ♪{\i0}
+Dialogue: 0,0:04:36.13,0:04:37.80,Default,,0,0,0,,{\i1}♪ Iwa{\i0}… ♪
+Dialogue: 0,0:04:39.71,0:04:41.79,Default,,0,0,0,,{\i1}♪ Is unchained ♪{\i0}
+Dialogue: 0,0:04:46.01,0:04:48.39,Default,,0,0,0,,I know what it's like\Nto watch your mother die.
+Dialogue: 0,0:04:56.96,0:05:00.59,Default,,0,0,0,,I fled… but I guess you couldn't do that.
+Dialogue: 0,0:05:00.67,0:05:02.00,Default,,0,0,0,,[mysterious music playing]
+Dialogue: 0,0:05:03.17,0:05:05.59,Default,,0,0,0,,I held my mother's lullabies in my heart.
+Dialogue: 0,0:05:06.71,0:05:08.67,Default,,0,0,0,,The songs were ancestral calls,
+Dialogue: 0,0:05:08.76,0:05:12.01,Default,,0,0,0,,connecting me to African deities\Nbeyond the plantation,
+Dialogue: 0,0:05:12.88,0:05:15.01,Default,,0,0,0,,beyond ocean crossings and mortal flesh.
+Dialogue: 0,0:05:16.34,0:05:18.17,Default,,0,0,0,,I could not be caged.
+Dialogue: 0,0:05:18.26,0:05:20.72,Default,,0,0,0,,No matter how many times\Nthey tried to take me.
+Dialogue: 0,0:05:20.80,0:05:22.59,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:05:22.67,0:05:24.30,Default,,0,0,0,,{\i1}I was always plotting an escape. {\i0}
+Dialogue: 0,0:05:24.38,0:05:25.71,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:25.80,0:05:27.63,Default,,0,0,0,,{\i1}But the slave drivers' eyes{\i0}\N{\i1}were always on me. {\i0}
+Dialogue: 0,0:05:29.51,0:05:31.64,Default,,0,0,0,,[Annette struggling]
+Dialogue: 0,0:05:32.30,0:05:33.13,Default,,0,0,0,,[groans]
+Dialogue: 0,0:05:34.46,0:05:36.38,Default,,0,0,0,,{\i1}I was 16 when they tried to brand me…{\i0}
+Dialogue: 0,0:05:39.09,0:05:41.22,Default,,0,0,0,,{\i1}but I was not going to be branded. {\i0}
+Dialogue: 0,0:05:41.30,0:05:43.05,Default,,0,0,0,,-[suspenseful music plays]\N-[sizzling]
+Dialogue: 0,0:06:02.05,0:06:04.26,Default,,0,0,0,,-[grunts]\N-[clangs]
+Dialogue: 0,0:06:04.34,0:06:06.59,Default,,0,0,0,,[mysterious music playing]
+Dialogue: 0,0:06:12.92,0:06:15.09,Default,,0,0,0,,[Annette] {\i1}I'd inherited{\i0}\N{\i1}from my father's bloodline{\i0}
+Dialogue: 0,0:06:15.17,0:06:18.21,Default,,0,0,0,,{\i1}the power of the god{\i0}\N{\i1}of war and iron, Ogun. {\i0}
+Dialogue: 0,0:06:18.30,0:06:19.80,Default,,0,0,0,,{\i1}I didn't know what was happening, {\i0}
+Dialogue: 0,0:06:19.88,0:06:23.26,Default,,0,0,0,,{\i1}but my guiding spirit heard my calls{\i0}\N{\i1}when I needed him the most. {\i0}
+Dialogue: 0,0:06:24.76,0:06:27.09,Default,,0,0,0,,You better run, little girl.
+Dialogue: 0,0:06:27.59,0:06:29.13,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:06:30.71,0:06:32.25,Default,,0,0,0,,[Vaublanc whistles]
+Dialogue: 0,0:06:32.34,0:06:35.42,Default,,0,0,0,,[chuckles] Run. Run as fast as you can.
+Dialogue: 0,0:06:35.92,0:06:37.84,Default,,0,0,0,,[barking]
+Dialogue: 0,0:06:37.92,0:06:38.96,Default,,0,0,0,,[panting]
+Dialogue: 0,0:06:41.55,0:06:42.47,Default,,0,0,0,,[gasps] No.
+Dialogue: 0,0:06:48.67,0:06:50.67,Default,,0,0,0,,[ethereal music playing]
+Dialogue: 0,0:07:01.84,0:07:02.67,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:07:02.76,0:07:03.59,Default,,0,0,0,,[panting]
+Dialogue: 0,0:07:03.67,0:07:06.05,Default,,0,0,0,,-[indistinct conversations]\N-[man singing in distance]
+Dialogue: 0,0:07:06.13,0:07:07.67,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:07:08.71,0:07:09.96,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:17.01,0:07:17.84,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:17.92,0:07:19.30,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:07:19.84,0:07:20.88,Default,,0,0,0,,[sniffs, snorts]
+Dialogue: 0,0:07:20.96,0:07:22.17,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:07:22.26,0:07:23.51,Default,,0,0,0,,-[barking]\N-[gasps]
+Dialogue: 0,0:07:24.42,0:07:26.00,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:07:26.09,0:07:28.92,Default,,0,0,0,,-[singing grows louder]\N-[opera music playing]
+Dialogue: 0,0:07:33.21,0:07:34.09,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:35.80,0:07:37.80,Default,,0,0,0,,{\an8}-[panting]\N-[music grows louder]
+Dialogue: 0,0:07:39.01,0:07:39.97,Default,,0,0,0,,[gasps softly]
+Dialogue: 0,0:08:08.59,0:08:11.59,Default,,0,0,0,,{\i1}Edouard believed singing{\i0}\N{\i1}was the soul's way of speaking. {\i0}
+Dialogue: 0,0:08:12.92,0:08:16.09,Default,,0,0,0,,{\i1}That's why, from pauper to statesman, {\i0}\N{\i1}everyone is drawn to music. {\i0}
+Dialogue: 0,0:08:17.17,0:08:18.42,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:08:18.51,0:08:21.01,Default,,0,0,0,,He'd say that when he was on stage
+Dialogue: 0,0:08:21.09,0:08:22.88,Default,,0,0,0,,{\i1}looking out to the audience, {\i0}
+Dialogue: 0,0:08:22.96,0:08:25.46,Default,,0,0,0,,{\i1}he could see the colors{\i0}\N{\i1}of everyone's soul. {\i0}
+Dialogue: 0,0:08:26.88,0:08:28.13,Default,,0,0,0,,{\i1}Mine was pink. {\i0}
+Dialogue: 0,0:08:36.92,0:08:38.05,Default,,0,0,0,,He was wrong, though.
+Dialogue: 0,0:08:39.09,0:08:41.63,Default,,0,0,0,,{\i1}Green is my favorite color. {\i0}
+Dialogue: 0,0:08:42.17,0:08:43.92,Default,,0,0,0,,[opera music and singing continue]
+Dialogue: 0,0:08:49.34,0:08:50.80,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:08:50.88,0:08:53.63,Default,,0,0,0,,[dogs barking]
+Dialogue: 0,0:09:04.34,0:09:07.13,Default,,0,0,0,,-[dogs barking]\N-Stop. Stop. Stop!
+Dialogue: 0,0:09:07.21,0:09:09.29,Default,,0,0,0,,-[music stops]\N-[patrons gasping, murmuring]
+Dialogue: 0,0:09:09.38,0:09:13.01,Default,,0,0,0,,Who the hell are you,\Nand what do you think you're doing?
+Dialogue: 0,0:09:13.09,0:09:15.17,Default,,0,0,0,,[Vaublanc] My slave came through here.
+Dialogue: 0,0:09:15.80,0:09:18.01,Default,,0,0,0,,My dogs can smell her.
+Dialogue: 0,0:09:18.09,0:09:20.63,Default,,0,0,0,,There are 500 people in this theater,
+Dialogue: 0,0:09:20.71,0:09:24.04,Default,,0,0,0,,and all any of us can smell is your dogs.
+Dialogue: 0,0:09:24.96,0:09:27.50,Default,,0,0,0,,I want my property back.
+Dialogue: 0,0:09:27.59,0:09:29.59,Default,,0,0,0,,[audience murmuring]
+Dialogue: 0,0:09:34.38,0:09:35.63,Default,,0,0,0,,But I can wait.
+Dialogue: 0,0:09:40.34,0:09:41.30,Default,,0,0,0,,[door closes]
+Dialogue: 0,0:09:42.34,0:09:43.22,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:09:46.34,0:09:47.22,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:09:47.92,0:09:49.92,Default,,0,0,0,,-[door opens]\N-[footsteps approaching]
+Dialogue: 0,0:09:50.67,0:09:53.38,Default,,0,0,0,,[shudders] No, no, no, no, no.\NNot now. No, no, no, no.
+Dialogue: 0,0:09:53.46,0:09:54.67,Default,,0,0,0,,[gasps softly]
+Dialogue: 0,0:09:56.09,0:09:58.05,Default,,0,0,0,,You're stepping on my French silks.
+Dialogue: 0,0:09:58.92,0:10:01.05,Default,,0,0,0,,-[magic hums]\N-[wood rattling]
+Dialogue: 0,0:10:02.84,0:10:04.30,Default,,0,0,0,,[magical humming fades]
+Dialogue: 0,0:10:04.38,0:10:06.46,Default,,0,0,0,,You need to get out of those wet clothes.
+Dialogue: 0,0:10:07.05,0:10:08.43,Default,,0,0,0,,Help yourself to something.
+Dialogue: 0,0:10:14.96,0:10:16.59,Default,,0,0,0,,Oh! Lovely.
+Dialogue: 0,0:10:16.67,0:10:18.46,Default,,0,0,0,,That's from {\i1}The Beggar's Opera{\i0}.
+Dialogue: 0,0:10:25.17,0:10:26.67,Default,,0,0,0,,He's a vampire, isn't he?
+Dialogue: 0,0:10:27.38,0:10:28.63,Default,,0,0,0,,Your master.
+Dialogue: 0,0:10:29.34,0:10:31.63,Default,,0,0,0,,-[Annette] Has he gone?\N-[Edouard] I doubt it.
+Dialogue: 0,0:10:31.71,0:10:34.17,Default,,0,0,0,,[Annette inhales] I'm fast. I can run.
+Dialogue: 0,0:10:34.67,0:10:37.75,Default,,0,0,0,,This is an island, baby. Can you swim?
+Dialogue: 0,0:10:41.30,0:10:42.18,Default,,0,0,0,,Mm.
+Dialogue: 0,0:10:49.17,0:10:50.25,Default,,0,0,0,,I'm Edouard.
+Dialogue: 0,0:10:51.63,0:10:52.46,Default,,0,0,0,,Annette.
+Dialogue: 0,0:10:53.42,0:10:57.05,Default,,0,0,0,,There's not that many places to hide\Nfor people that look like us.
+Dialogue: 0,0:10:58.38,0:10:59.59,Default,,0,0,0,,You're thinking,
+Dialogue: 0,0:10:59.67,0:11:02.42,Default,,0,0,0,,"Oh, but he was born free.\NHe's not like me. "
+Dialogue: 0,0:11:03.46,0:11:06.88,Default,,0,0,0,,It's what's in our hearts\Nthat matters, Annette.
+Dialogue: 0,0:11:06.96,0:11:09.00,Default,,0,0,0,,So why do you sing for these people?
+Dialogue: 0,0:11:09.51,0:11:11.97,Default,,0,0,0,,I make them happy,\Nand they lower their guard
+Dialogue: 0,0:11:12.05,0:11:14.01,Default,,0,0,0,,and loosen their tongues.
+Dialogue: 0,0:11:14.55,0:11:16.68,Default,,0,0,0,,You learn useful information that way.
+Dialogue: 0,0:11:17.42,0:11:19.92,Default,,0,0,0,,It helps when I have to hide runaways.
+Dialogue: 0,0:11:21.88,0:11:25.26,Default,,0,0,0,,-[mysterious music playing]\N-[horse and carriage approaching]
+Dialogue: 0,0:11:25.34,0:11:26.97,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:11:34.67,0:11:37.92,Default,,0,0,0,,[Annette] {\i1}Edouard took me up{\i0}\N{\i1}to the mountains to join the Maroons, {\i0}
+Dialogue: 0,0:11:39.21,0:11:43.00,Default,,0,0,0,,{\i1}escaped slaves mobilizing a resistance, {\i0}\N{\i1}which I had just joined. {\i0}
+Dialogue: 0,0:11:45.17,0:11:46.05,Default,,0,0,0,,[magic hums]
+Dialogue: 0,0:11:52.26,0:11:55.97,Default,,0,0,0,,[reciting incantation in Creole]
+Dialogue: 0,0:11:58.59,0:12:02.09,Default,,0,0,0,,[reciting incantation in Creole]
+Dialogue: 0,0:12:02.17,0:12:03.63,Default,,0,0,0,,[Annette panting]
+Dialogue: 0,0:12:06.21,0:12:08.50,Default,,0,0,0,,{\i1}Cecile was the high priestess. {\i0}
+Dialogue: 0,0:12:08.59,0:12:10.09,Default,,0,0,0,,{\i1}She taught me spells. {\i0}
+Dialogue: 0,0:12:11.30,0:12:14.09,Default,,0,0,0,,{\i1}How to open spiritual crossroads{\i0}\N{\i1}for ceremonies. {\i0}
+Dialogue: 0,0:12:14.17,0:12:15.55,Default,,0,0,0,,[sizzling]
+Dialogue: 0,0:12:16.34,0:12:20.13,Default,,0,0,0,,[Annette] {\i1}How to quieten my fear{\i0}\N{\i1}so that I could hear Ogun clearly. {\i0}
+Dialogue: 0,0:12:21.09,0:12:22.42,Default,,0,0,0,,Close your eyes.
+Dialogue: 0,0:12:23.55,0:12:25.26,Default,,0,0,0,,-Breathe in.\N-[inhales]
+Dialogue: 0,0:12:25.34,0:12:27.05,Default,,0,0,0,,-Breathe out.\N-[exhales]
+Dialogue: 0,0:12:27.67,0:12:29.50,Default,,0,0,0,,-Breathe in.\N-[inhales]
+Dialogue: 0,0:12:29.59,0:12:31.55,Default,,0,0,0,,-Breathe out.\N-[exhales]
+Dialogue: 0,0:12:33.46,0:12:35.46,Default,,0,0,0,,[intriguing music playing]
+Dialogue: 0,0:12:37.01,0:12:38.09,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:12:46.21,0:12:49.54,Default,,0,0,0,,-[reciting incantation in Creole]\N-[rattles]
+Dialogue: 0,0:12:50.17,0:12:52.42,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:12:53.59,0:12:56.42,Default,,0,0,0,,[reciting incantation in Creole]
+Dialogue: 0,0:12:58.38,0:12:59.71,Default,,0,0,0,,[Annette] {\i1}Warriors in arms. {\i0}
+Dialogue: 0,0:13:01.26,0:13:02.93,Default,,0,0,0,,{\i1}Family in hearts. {\i0}
+Dialogue: 0,0:13:03.01,0:13:05.43,Default,,0,0,0,,[Cecile] Revolution is sweeping France,
+Dialogue: 0,0:13:06.13,0:13:10.92,Default,,0,0,0,,humbling the lords and ladies and dukes\Nand, who knows, maybe even kings.
+Dialogue: 0,0:13:11.46,0:13:15.46,Default,,0,0,0,,Liberty, equality, fraternity, they say,
+Dialogue: 0,0:13:16.05,0:13:20.34,Default,,0,0,0,,but their revolution will not break\Nour chains of bondage.
+Dialogue: 0,0:13:20.42,0:13:24.59,Default,,0,0,0,,Slaves will still be beaten,\Ntortured, and oppressed.
+Dialogue: 0,0:13:25.17,0:13:31.38,Default,,0,0,0,,{\an8}We must discard the god of the whites\Nand listen to the voice of emancipation.
+Dialogue: 0,0:13:31.46,0:13:32.79,Default,,0,0,0,,[all cheering]
+Dialogue: 0,0:13:32.88,0:13:35.71,Default,,0,0,0,,[Cecile] It is time for Saint-Domingue
+Dialogue: 0,0:13:35.80,0:13:36.97,Default,,0,0,0,,to burn!
+Dialogue: 0,0:13:39.55,0:13:41.34,Default,,0,0,0,,[Richter] {\i1}It sounds like an epic battle. {\i0}
+Dialogue: 0,0:13:44.38,0:13:47.17,Default,,0,0,0,,[Annette] {\i1}Freedom was sweeter{\i0}\N{\i1}than the sugar we harvested. {\i0}
+Dialogue: 0,0:13:47.26,0:13:48.59,Default,,0,0,0,,[people shouting]
+Dialogue: 0,0:13:48.67,0:13:51.09,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:13:51.88,0:13:53.67,Default,,0,0,0,,[Annette] {\i1}I hunted down Vaublanc. {\i0}
+Dialogue: 0,0:13:55.38,0:13:57.55,Default,,0,0,0,,-[crickets chirping]\N-[tense music playing]
+Dialogue: 0,0:14:06.96,0:14:09.84,Default,,0,0,0,,What do you think\Nthis rebellion will change?
+Dialogue: 0,0:14:10.51,0:14:13.39,Default,,0,0,0,,There will always be masters and servants.
+Dialogue: 0,0:14:14.01,0:14:16.18,Default,,0,0,0,,Slavery is the natural order.
+Dialogue: 0,0:14:17.42,0:14:19.21,Default,,0,0,0,,You can't kill us all.
+Dialogue: 0,0:14:20.46,0:14:21.75,Default,,0,0,0,,I can kill you.
+Dialogue: 0,0:14:22.84,0:14:25.67,Default,,0,0,0,,You're still that scared little girl
+Dialogue: 0,0:14:26.71,0:14:29.29,Default,,0,0,0,,singing her little songs at bath time.
+Dialogue: 0,0:14:31.05,0:14:32.80,Default,,0,0,0,,-[magic humming]\N-[grunts]
+Dialogue: 0,0:14:36.09,0:14:37.59,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:37.67,0:14:38.59,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:38.67,0:14:40.09,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:40.17,0:14:41.92,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:42.76,0:14:44.09,Default,,0,0,0,,[groans weakly]
+Dialogue: 0,0:14:45.21,0:14:46.17,Default,,0,0,0,,[Annette straining]
+Dialogue: 0,0:14:49.46,0:14:50.34,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:52.84,0:14:54.97,Default,,0,0,0,,[chirping]
+Dialogue: 0,0:15:02.55,0:15:03.43,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:15:03.51,0:15:06.18,Default,,0,0,0,,[Edouard singing\N"Il Mio Tesoro" by Mozart in Italian]
+Dialogue: 0,0:15:27.09,0:15:28.72,Default,,0,0,0,,Vaublanc changed into a bat.
+Dialogue: 0,0:15:29.26,0:15:30.76,Default,,0,0,0,,What other magic can they do?
+Dialogue: 0,0:15:32.30,0:15:34.18,Default,,0,0,0,,Cecile, what's wrong?
+Dialogue: 0,0:15:35.09,0:15:37.38,Default,,0,0,0,,-[loud whooshing]\N-[monster snarling]
+Dialogue: 0,0:15:38.67,0:15:40.42,Default,,0,0,0,,[bats screeching]
+Dialogue: 0,0:15:42.42,0:15:44.09,Default,,0,0,0,,[whimpering, groaning]
+Dialogue: 0,0:15:44.17,0:15:46.34,Default,,0,0,0,,-I'm here. Cecile, I-- I'm here.\N-[groaning]
+Dialogue: 0,0:15:46.42,0:15:48.55,Default,,0,0,0,,-[shudders]\N-[eerie music playing]
+Dialogue: 0,0:15:48.63,0:15:54.30,Default,,0,0,0,,[gasping] Suffering, death,\Nhundreds of thousands of dead.
+Dialogue: 0,0:15:55.05,0:15:57.55,Default,,0,0,0,,She's worse than Vaublanc could ever be.
+Dialogue: 0,0:15:58.55,0:16:02.30,Default,,0,0,0,,The Vampire Messiah, she calls herself.
+Dialogue: 0,0:16:02.88,0:16:04.05,Default,,0,0,0,,Here in Saint-Domingue?
+Dialogue: 0,0:16:04.59,0:16:06.26,Default,,0,0,0,,No. Not yet.
+Dialogue: 0,0:16:07.21,0:16:08.92,Default,,0,0,0,,Across the ocean.
+Dialogue: 0,0:16:09.55,0:16:11.84,Default,,0,0,0,,She will conquer Europe first,
+Dialogue: 0,0:16:12.42,0:16:14.71,Default,,0,0,0,,unless we stop her.
+Dialogue: 0,0:16:21.80,0:16:22.68,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:16:23.42,0:16:24.88,Default,,0,0,0,,I have to go to France.
+Dialogue: 0,0:16:25.46,0:16:26.63,Default,,0,0,0,,Then I'm coming with you.
+Dialogue: 0,0:16:33.30,0:16:35.30,Default,,0,0,0,,He'll be waiting when I get back.
+Dialogue: 0,0:16:35.96,0:16:38.25,Default,,0,0,0,,Warriors in arms, Annette.
+Dialogue: 0,0:16:39.55,0:16:41.43,Default,,0,0,0,,Family in hearts.
+Dialogue: 0,0:16:44.63,0:16:46.21,Default,,0,0,0,,[Annette] He was so brave,
+Dialogue: 0,0:16:46.84,0:16:48.67,Default,,0,0,0,,so committed to our freedom.
+Dialogue: 0,0:16:50.21,0:16:51.25,Default,,0,0,0,,We'll avenge him.
+Dialogue: 0,0:16:52.42,0:16:53.59,Default,,0,0,0,,I swear.
+Dialogue: 0,0:16:55.46,0:16:57.46,Default,,0,0,0,,[mysterious music playing]
+Dialogue: 0,0:17:04.88,0:17:06.63,Default,,0,0,0,,-[music continues]\N-[blade whirling]
+Dialogue: 0,0:17:28.09,0:17:30.09,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:17:31.76,0:17:32.59,Default,,0,0,0,,[Mizrak grunts]
+Dialogue: 0,0:17:33.84,0:17:36.42,Default,,0,0,0,,Who the fuck are you,\Nand what do you want?
+Dialogue: 0,0:17:38.63,0:17:40.17,Default,,0,0,0,,[grunts, gasps]
+Dialogue: 0,0:17:40.26,0:17:44.51,Default,,0,0,0,,Why is your Abbot forging night creatures\Nfor the Vampire Messiah?
+Dialogue: 0,0:17:47.21,0:17:49.71,Default,,0,0,0,,It doesn't sit well with your faith.
+Dialogue: 0,0:17:49.80,0:17:51.93,Default,,0,0,0,,What do you know about faith?
+Dialogue: 0,0:17:52.01,0:17:53.14,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:53.21,0:17:54.84,Default,,0,0,0,,Faith is a foundation.
+Dialogue: 0,0:17:55.63,0:17:57.05,Default,,0,0,0,,Faith is order.
+Dialogue: 0,0:17:57.80,0:18:01.76,Default,,0,0,0,,"When you walk through fire, you shall not\Nbe burned, nor will flames consume you. "
+Dialogue: 0,0:18:01.84,0:18:03.72,Default,,0,0,0,,Isaiah, 43:2.
+Dialogue: 0,0:18:03.80,0:18:06.93,Default,,0,0,0,,Faith is a companion\Nin the hardest of times.
+Dialogue: 0,0:18:07.51,0:18:09.18,Default,,0,0,0,,When the world abandons you.
+Dialogue: 0,0:18:09.76,0:18:12.64,Default,,0,0,0,,Oh. Has the world abandoned you, Mizrak?
+Dialogue: 0,0:18:16.26,0:18:19.22,Default,,0,0,0,,You know my name, tell me yours.
+Dialogue: 0,0:18:20.05,0:18:22.68,Default,,0,0,0,,The revolution's forcing everyone\Nto choose sides.
+Dialogue: 0,0:18:23.92,0:18:27.55,Default,,0,0,0,,Clergyman who don't profess loyalty\Nto the state are being guillotined.
+Dialogue: 0,0:18:27.63,0:18:31.21,Default,,0,0,0,,And you'd rather be loyal\Nto Erzsebet Bathory?
+Dialogue: 0,0:18:31.30,0:18:33.93,Default,,0,0,0,,-[ominous music playing]\N-Do you have any idea who she is?
+Dialogue: 0,0:18:34.01,0:18:35.93,Default,,0,0,0,,What she's capable of?
+Dialogue: 0,0:18:36.01,0:18:37.47,Default,,0,0,0,,[Mizrak groans, grunts]
+Dialogue: 0,0:18:37.55,0:18:38.97,Default,,0,0,0,,[grunts, pants]
+Dialogue: 0,0:18:39.05,0:18:44.43,Default,,0,0,0,,The moment she doesn't need you,\Nshe'll turn on you and murder you, slowly,
+Dialogue: 0,0:18:44.51,0:18:45.93,Default,,0,0,0,,one by one.
+Dialogue: 0,0:18:46.42,0:18:48.55,Default,,0,0,0,,[scoffs, chuckles]
+Dialogue: 0,0:18:48.63,0:18:52.34,Default,,0,0,0,,You expect me\Nto believe you care, vampire?
+Dialogue: 0,0:18:53.80,0:18:57.47,Default,,0,0,0,,Let's do this again,\Nsomewhere more comfortable.
+Dialogue: 0,0:19:00.01,0:19:02.89,Default,,0,0,0,,My name is Olrox, by the way.
+Dialogue: 0,0:19:02.96,0:19:05.00,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:19:05.09,0:19:07.67,Default,,0,0,0,,[intriguing music playing]
+Dialogue: 0,0:19:31.42,0:19:34.00,Default,,0,0,0,,[Erzsebet] Is everything ready\Nin Machecoul?
+Dialogue: 0,0:19:34.09,0:19:36.47,Default,,0,0,0,,Devotees are filling the château.
+Dialogue: 0,0:19:36.55,0:19:38.84,Default,,0,0,0,,The Marquis is excited to meet you,
+Dialogue: 0,0:19:38.92,0:19:41.34,Default,,0,0,0,,and I'm meeting the Forgemaster tomorrow.
+Dialogue: 0,0:19:41.84,0:19:42.88,Default,,0,0,0,,[Erzsebet] Mm.
+Dialogue: 0,0:19:43.88,0:19:49.26,Default,,0,0,0,,I dreamt last night\Nabout the world we are making.
+Dialogue: 0,0:19:49.92,0:19:54.59,Default,,0,0,0,,The Empress of Russia,\Nthe Holy Roman Emperor,
+Dialogue: 0,0:19:54.67,0:20:00.30,Default,,0,0,0,,the Ottoman Sultan, the Pope,\Nall kneeling before me,
+Dialogue: 0,0:20:00.38,0:20:02.59,Default,,0,0,0,,kissing my feet.
+Dialogue: 0,0:20:03.09,0:20:05.38,Default,,0,0,0,,[moans] It was such a beautiful dream.
+Dialogue: 0,0:20:06.42,0:20:08.30,Default,,0,0,0,,They're all going to kneel, Countess.
+Dialogue: 0,0:20:09.26,0:20:10.55,Default,,0,0,0,,Every single one.
+Dialogue: 0,0:20:13.80,0:20:17.26,Default,,0,0,0,,We've all heard about the slave uprising\Nin Saint-Domingue.
+Dialogue: 0,0:20:18.05,0:20:21.80,Default,,0,0,0,,Tonight, we've got someone\Nwho took part in it.
+Dialogue: 0,0:20:21.88,0:20:24.30,Default,,0,0,0,,A great revolutionary leader.
+Dialogue: 0,0:20:24.80,0:20:26.84,Default,,0,0,0,,I give you Annette.
+Dialogue: 0,0:20:30.71,0:20:32.04,Default,,0,0,0,,They're going to love you.
+Dialogue: 0,0:20:39.55,0:20:43.88,Default,,0,0,0,,{\i1}Egun mojuba. {\i0}Ancestors, I give respect.
+Dialogue: 0,0:20:47.13,0:20:49.05,Default,,0,0,0,,I am not a revolutionary leader.
+Dialogue: 0,0:20:49.92,0:20:55.46,Default,,0,0,0,,I am a girl who used to be a slave\Nuntil slavery could be endured no longer.
+Dialogue: 0,0:20:57.17,0:21:02.13,Default,,0,0,0,,This revolution,\Nit speaks of something it calls reason,
+Dialogue: 0,0:21:02.92,0:21:05.88,Default,,0,0,0,,but only God can save your souls.
+Dialogue: 0,0:21:06.71,0:21:11.13,Default,,0,0,0,,We lit a spark, a few of us at first\Nhiding in the mountains,
+Dialogue: 0,0:21:11.21,0:21:14.79,Default,,0,0,0,,but the sugar and tobacco fields\Nhad dried out in the sun,
+Dialogue: 0,0:21:14.88,0:21:19.13,Default,,0,0,0,,and the spark lit a flame,\Nand then the flame was an inferno,
+Dialogue: 0,0:21:19.21,0:21:23.21,Default,,0,0,0,,and all their power and cruelty\Ncrumbled before us.
+Dialogue: 0,0:21:23.30,0:21:26.59,Default,,0,0,0,,-[people cheering]\N-Liberty, equality, fraternity!
+Dialogue: 0,0:21:27.76,0:21:29.51,Default,,0,0,0,,They burn Catholic churches
+Dialogue: 0,0:21:29.59,0:21:32.42,Default,,0,0,0,,and destroy statues\Nof Mary and the saints,
+Dialogue: 0,0:21:32.51,0:21:34.97,Default,,0,0,0,,and call it reason.
+Dialogue: 0,0:21:35.05,0:21:37.80,Default,,0,0,0,,I call it the work of the devil.
+Dialogue: 0,0:21:37.88,0:21:39.67,Default,,0,0,0,,-[roars]\N-[dramatic music playing]
+Dialogue: 0,0:21:47.67,0:21:50.46,Default,,0,0,0,,It's all right, stay in your seats.
+Dialogue: 0,0:21:51.05,0:21:52.01,Default,,0,0,0,,We're safe.
+Dialogue: 0,0:21:52.63,0:21:54.96,Default,,0,0,0,,God will protect us.
+Dialogue: 0,0:21:55.46,0:21:57.42,Default,,0,0,0,,-[exciting music playing]\N-[snarling]
+Dialogue: 0,0:21:59.42,0:22:01.42,Default,,0,0,0,,Split up. Clear pathways.
+Dialogue: 0,0:22:04.42,0:22:05.75,Default,,0,0,0,,-[metal rasping]\N-[gasps]
+Dialogue: 0,0:22:07.21,0:22:08.25,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:22:09.30,0:22:10.55,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:22:14.17,0:22:15.38,Default,,0,0,0,,[Richter grunts]
+Dialogue: 0,0:22:17.09,0:22:18.30,Default,,0,0,0,,[whip cracks]
+Dialogue: 0,0:22:21.80,0:22:23.05,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:22:25.55,0:22:26.59,Default,,0,0,0,,Go!
+Dialogue: 0,0:22:27.51,0:22:28.55,Default,,0,0,0,,[roars]
+Dialogue: 0,0:22:33.84,0:22:35.92,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:22:38.67,0:22:39.59,Default,,0,0,0,,[roars]
+Dialogue: 0,0:22:42.84,0:22:46.26,Default,,0,0,0,,[Annette grunting]
+Dialogue: 0,0:22:47.59,0:22:48.51,Default,,0,0,0,,[shrieks in pain]
+Dialogue: 0,0:22:48.59,0:22:49.67,Default,,0,0,0,,[Annette panting]
+Dialogue: 0,0:22:49.76,0:22:50.97,Default,,0,0,0,,[roars]
+Dialogue: 0,0:22:52.84,0:22:54.47,Default,,0,0,0,,-[grunts]\N-[shrieks]
+Dialogue: 0,0:22:56.13,0:22:58.13,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:22:58.21,0:23:00.25,Default,,0,0,0,,[eerie music building]
+Dialogue: 0,0:23:02.92,0:23:03.80,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:23:03.88,0:23:05.42,Default,,0,0,0,,[sizzling]
+Dialogue: 0,0:23:10.42,0:23:12.38,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:23:34.55,0:23:35.93,Default,,0,0,0,,[growls]
+Dialogue: 0,0:23:36.01,0:23:37.84,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:23:37.92,0:23:39.92,Default,,0,0,0,,What the fuck just happened?
+Dialogue: 0,0:23:40.80,0:23:41.72,Default,,0,0,0,,It was Edouard.
+Dialogue: 0,0:23:43.09,0:23:44.34,Default,,0,0,0,,I saw his eyes.
+Dialogue: 0,0:23:44.84,0:23:46.88,Default,,0,0,0,,What? What do you mean?
+Dialogue: 0,0:23:47.76,0:23:49.14,Default,,0,0,0,,-He's dead.\N-[sobbing softly]
+Dialogue: 0,0:23:51.59,0:23:54.30,Default,,0,0,0,,-They're going to the abbey.\N-[Annette sobbing]
+Dialogue: 0,0:23:54.38,0:23:56.38,Default,,0,0,0,,[sad, ethereal music playing]
+Dialogue: 0,0:23:58.05,0:23:59.38,Default,,0,0,0,,He's a night creature.
+Dialogue: 0,0:24:00.80,0:24:03.63,Default,,0,0,0,,My sweet, beautiful Edouard\Nhas been turned into a monster
+Dialogue: 0,0:24:03.71,0:24:04.88,Default,,0,0,0,,conjured from hell.
+Dialogue: 0,0:24:10.09,0:24:12.30,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:24:16.13,0:24:18.88,Default,,0,0,0,,[gentle, ethereal music playing]
